@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Abel&display=swap");
+
+:root {
+  --font-family: "Abel", sans-serif;
+}
+
+body,
+html {
+  font-family: var(--font-family);
+}
+
+.font {
+  font-family: var(--font-family);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+#team {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  border-left: 1px solid rgba(0, 0, 0, 0.04);
+}
